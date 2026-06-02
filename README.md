@@ -8,4 +8,4 @@ This repository contains the CTS DN Upskilling project files organized in the fo
 - `CTS SQL/`
 - `LocalCommunityEventPortal (CTS)/`
 
-Each folder preserves the existing filenames and structure as provided.
+
